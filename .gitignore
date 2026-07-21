@@ -1,0 +1,34 @@
+# Build folders
+Debug/
+Release/
+
+# Object files
+*.o
+*.d
+*.su
+
+# Executables
+*.elf
+*.hex
+*.bin
+*.map
+
+# Eclipse / STM32CubeIDE
+.settings/
+.metadata/
+.project
+.cproject
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.tmp
+*.bak
+
+# Logs
+*.log
