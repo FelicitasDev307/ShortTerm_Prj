@@ -4,18 +4,18 @@ All notable changes to this project will be documented in this file.
 
 ---
 
-## [0.1.0] - 2026-07-21
+## [0.1.0] - Milestone 0 - 2026-07-21
 
 ### Added
 
-- Initial project structure
 - Git repository
+- Initial project structure
 - README
 - LICENSE
 - CHANGELOG
 - STM32CubeIDE project
 
-### Planned
+### Planned - Milestone 1 - 2026-07-22
 
-- RCC Driver
-- GPIO Driver
+- Design Platform and Common
+- Design RCC module
